@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Scroll Stopper",
+  "version": "1.0.0",
+  "description": "Blocks YouTube Shorts and Instagram Reels to help you stay focused",
+  "permissions": [
+    "webNavigation",
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://www.instagram.com/*",
+    "https://www.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
+
